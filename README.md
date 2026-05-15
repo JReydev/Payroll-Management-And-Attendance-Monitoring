@@ -58,3 +58,12 @@ A PHP-based payroll, attendance, and job-order management system built for local
 ## License
 
 This project does not include an explicit license. Use and modify as needed for local or internal deployments.
+
+<img width="1919" height="952" alt="image" src="https://github.com/user-attachments/assets/a80698a2-9080-40ca-b016-9931532be5d0" />
+<img width="1919" height="941" alt="image" src="https://github.com/user-attachments/assets/6119f935-57c0-4514-be0c-1c65c07dfecf" />
+<img width="1919" height="942" alt="image" src="https://github.com/user-attachments/assets/dd3b4bd8-3e2e-4ed7-9d22-4954ad8eefe4" />
+<img width="1918" height="946" alt="image" src="https://github.com/user-attachments/assets/ebbf147c-5150-4ffa-8e89-0f01b66f0fbd" />
+
+
+
+
