@@ -1,0 +1,222 @@
+.container {
+    padding: 18px;
+    background: #ffffff;
+    border-radius: 14px;
+    border: 1px solid #d9e6f7;
+    box-shadow: 0 10px 22px rgba(18, 34, 64, 0.07);
+    margin-top: 20px;
+    position: relative;
+}
+
+.container > button {
+    background: linear-gradient(135deg, #1f7ae0, #1665c5);
+    color: white;
+    padding: 10px 16px;
+    min-height: 40px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-bottom: 14px;
+    font-weight: 800;
+    font-size: 13px;
+    letter-spacing: .01em;
+}
+
+.container > button:hover {
+    filter: brightness(1.04);
+}
+
+.container table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    table-layout: auto;
+    min-width: 780px;
+}
+
+.container table, .container th, .container td {
+    border: none;
+}
+
+.container table th,
+.container table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e9eff9;
+    color: #1d2d50;
+    font-size: 13px;
+}
+
+.container table th {
+    background: linear-gradient(90deg, #135ac4, #1d7be6);
+    color: #fff;
+    font-weight: 800;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.container table tbody tr:hover {
+    background-color: #f4f9ff;
+    cursor: pointer;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2100;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(7, 16, 35, 0.55);
+    backdrop-filter: blur(2px);
+}
+
+.modal-content {
+    background: #ffffff;
+    margin: 80px auto;
+    padding: 24px;
+    width: min(92vw, 560px);
+    border-radius: 14px;
+    border: 1px solid #dce8f7;
+    box-shadow: 0 20px 40px rgba(14, 25, 50, 0.2);
+}
+
+.modal-content h2 {
+    margin-bottom: 16px;
+    color: #16284a;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.modal-content label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 700;
+    color: #445471;
+}
+
+.modal-content input[type="text"],
+.modal-content input[type="number"],
+.modal-content input[type="email"],
+.modal-content input[type="date"],
+.modal-content input[type="tel"],
+.modal-content input[type="password"],
+.modal-content select,
+.modal-content textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 14px;
+    border: 1px solid #d6e4f8;
+    border-radius: 10px;
+    font-size: 15px;
+    color: #1e2e51;
+    background: #fff;
+}
+
+.modal-content button[type="submit"] {
+    background: linear-gradient(135deg, #1f7ae0, #1665c5);
+    color: #fff;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.modal-content button[type="submit"]:hover {
+    filter: brightness(1.04);
+}
+
+.close {
+    color: #7b87a1;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: #2a3f66;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.action-buttons {
+    position: sticky;
+    bottom: 0;
+    left: 0;
+    padding-top: 12px;
+    background: #fff;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.back {
+    position: sticky;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    gap: 10px;
+    padding-top: 12px;
+    background: #fff;
+}
+
+button {
+    border: none;
+    border-radius: 10px;
+    padding: 10px 16px;
+    min-height: 40px;
+    cursor: pointer;
+    transition: transform .15s ease, filter .15s ease;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.03);
+}
+
+button:disabled {
+    background-color: #c8d3e4;
+    color: #7d8aa3;
+    cursor: not-allowed;
+}
+
+#editButton {
+    background-color: #1d7be6;
+    color: #fff;
+}
+
+#deleteButton {
+    background-color: #df4f4f;
+    color: #fff;
+}
+
+#obButton {
+    background-color: #31a772;
+    color: #fff;
+}
+
+.selected {
+    background-color: #ddeeff !important;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 12px;
+    }
+
+    .modal-content {
+        margin: 20px auto;
+        padding: 16px;
+    }
+}
